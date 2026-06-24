@@ -52,7 +52,7 @@ A Chrome extension that summarizes any webpage using OpenAI's GPT-4o-mini and le
 
 1. Clone the repo:
    ```bash
-   git clone https://github.com/YOUR_USERNAME/page-summarizer.git
+   git clone https://github.com/vasudhanarayanan/page-summarizer.git
    ```
 
 2. Open Chrome and navigate to `chrome://extensions`
